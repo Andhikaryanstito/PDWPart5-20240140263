@@ -1,0 +1,92 @@
+body {
+    background-color: #e2e8f0; 
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #333333;
+    margin: 40px 20px;
+}
+
+.container {
+    background-color: #ffffff; 
+    max-width: 1050px; 
+    margin: 0 auto; 
+    padding: 40px; 
+    border: 2px solid #cbd5e1; 
+    border-radius: 12px; 
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08); 
+}
+
+h2 {
+    color: #212529;
+    font-size: 24pt;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+#judul {
+    background-color: #e8f5e9; 
+    border-left: 5px solid #2e7d32; 
+    color: #2e7d32;
+    display: inline-block;
+    padding: 12px 60px;
+    font-size: 15pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+table {
+    background-color: #ffffff; 
+    border-collapse: collapse;
+    border: 1px solid #dee2e6; 
+}
+
+.header-tabel th {
+    background-color: #6a1b9a; 
+    color: #ffffff;
+    padding: 16px;
+    border: 1px solid #dee2e6;
+}
+
+#jdl {
+    font-size: 12pt;
+    margin: 0;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+td {
+    border: 1px solid #dee2e6;
+    padding: 20px;
+    vertical-align: top;
+}
+
+.foto {
+    width: 140px;
+    height: 140px;
+    border-radius: 6px;
+    object-fit: contain; 
+    background-color: #ffffff;
+}
+
+#member {
+    width: 90px;
+    display: inline-block;
+    font-weight: 600;
+    color: #6c757d; 
+    margin: 8px 0;
+}
+
+#mnama, #mposisi, #mtgl, #msub {
+    font-family: inherit;
+    display: inline-block;
+    margin: 8px 0;
+    color: #212529; 
+    font-weight: 500;
+}
+
+#mnama {
+    color: #1976d2; 
+    font-weight: 700;
+}
